@@ -1,0 +1,307 @@
+--bg-main: #F8F8F6;      /* off-white */
+--text-main: #1F1F1F;   /* charcoal */
+--text-muted: #6B6B6B;  /* secondary text */
+--accent: #637EB6;      /* your chosen accent */
+--border-light: #E3E3E0;
+
+h1 {
+  	font-size: 3rem;
+  	font-weight: 600;
+}
+
+h2 {
+  	font-size: 1.75rem;
+  	font-weight: 600;
+}
+
+h3 {
+  	font-size: 1.25rem;
+  	font-weight: 500;
+}
+
+p {
+  	font-size: 1rem;
+  	line-height: 1.7;
+}
+
+.container {
+  	max-width: 1200px;
+  	margin: 0 auto;
+  	padding: 0 2rem;
+}
+
+section {
+  	padding: 6rem 0;
+	background: #F8F8F6;
+}
+
+.nav {
+	background: #F8F8F6;
+}
+
+#nav-inner {
+  	display: flex;
+  	justify-content: space-between;
+  	align-items: center;
+}
+
+#logo {
+  	width: 25%;
+}
+
+nav ul li {
+	display: inline-block;
+	list-style: none;
+	color: #1F1F1F;
+	font-size: 18px;
+	position: relative;
+}
+
+.nav ul li a {
+	display: inline-block;
+  	color: #1F1F1F;
+  	text-decoration: none;
+  	margin-left: 2rem;
+	transition: transform 0.3s ease;
+}
+
+.nav a:hover {
+	transform: scale(1.25);
+	text-decoration: none;
+	color: #637EB6;
+}
+
+.hero {
+  	position: relative;
+  	padding: 8rem 0;
+  	background-color: #F8F8F6;
+  	overflow: hidden;
+}
+
+.hero::before {
+  	content: "";
+  	position: absolute;
+  	inset: 0;
+
+  	background-image:
+    	linear-gradient(
+      	to bottom,
+      	rgba(248, 248, 246, 0) 60%,
+      	rgba(248, 248, 246, 1) 100%
+    	),
+		linear-gradient(
+		to top, rgba(248, 248, 246, 0) 60%,
+		rgba(248, 248, 246, 1) 100%
+		),
+    	url("images/silk-texture.jpg");
+
+  	background-size: cover;
+  	background-position: center top;
+  	opacity: 0.5; /* keep this low */
+  	filter: blur(8px);
+  	z-index: 0;
+}
+
+.hero * {
+  	position: relative;
+  	z-index: 1;
+}
+
+.hero h1 {
+	color: #1F1F1F;
+  	margin-bottom: 1rem;
+}
+
+.hero-sub {
+  	max-width: 600px;
+  	color: #6B6B6B;
+}
+
+.hero h1::after {
+  	content: "";
+  	display: block;
+  	width: 135px;
+  	height: 3px;
+  	background: #637EB6;
+  	margin-top: 1.5rem;
+}
+
+.project-list {
+  	display: grid;
+  	gap: 2.5rem;
+  	margin-top: 3rem;
+	background-color: #F8F8F6;
+}
+
+#projects div h2::after {
+	content: "";
+  	display: block;
+  	width: 98px;
+  	height: 3px;
+  	background: #637EB6;
+  	margin-top: 1.5rem;
+}
+
+.project {
+  	padding: 2rem;
+  	border-radius: 10px;
+  	border: 3px solid #637EB6;
+	transition: transform 0.3s ease;
+	background-color: #F8F8F6;
+	color: #1F1F1F;
+}
+
+.project:hover {
+	transform: scale(1.25);
+	background-image:
+		linear-gradient(
+			to bottom,
+			rgba(99, 126,182, 0),
+			rgba(99, 126,182, 1)
+		);
+	text-decoration: none;
+}
+
+.project h3 {
+  	margin-bottom: 0.5rem;
+}
+
+.project-tags {
+  	font-size: 0.85rem;
+  	color: #6B6B6B;
+}
+
+a {
+  	color: #637EB6;
+  	text-decoration: none;
+}
+
+a:hover {
+  	text-decoration: none;
+}
+
+#about h2:after {
+	content: "";
+  	display: block;
+  	width: 121px;
+  	height: 3px;
+  	background: #637EB6;
+  	margin-top: 1.5rem;
+}
+
+.tab-titles {
+	display: flex;
+	margin: 20px 0 40px;
+}
+
+.tab-links {
+	margin-right: 50px;
+	font-size: 18px;
+	font-weight: 500;
+	cursor: pointer;
+	position: relative;
+}
+
+.tab-links::after {
+	content: '';
+	width: 0;
+	height: 3px;
+	background: #637EB6;
+	position: absolute;
+	left: 0;
+	bottom: -8px;
+	transition: o.5s;
+}
+
+.tab-links.active-link::after {
+	width: 50%;
+	transform: scale(1.25);
+}
+
+.tab-contents ul li {
+	list-style: none;
+	margin: 10px 0;
+	color: #6B6B6B;
+}
+
+.tab-contents ul li span {
+	color: #637EB6;
+	font-size: 14px;
+}
+
+.tab-contents {
+	display: none;
+}
+
+.tab-contents.active-tab {
+	display: block;
+}
+
+#contact div h2:after {
+	content: "";
+  	display: block;
+  	width: 95px;
+  	height: 3px;
+  	background: #637EB6;
+  	margin-top: 1.5rem;
+}
+
+.contact-left {
+	flex-basis: 35%;
+}
+
+.contact-right {
+	flex-basis: 60%;
+}
+
+.contact-left p {
+	margin-top: 30px;
+}
+
+.contact-left p i {
+	color: #637EB6;
+	margin-right: 15px;
+	font-size: 25px;
+}
+
+.social-icons {
+	margin-top: 30px;
+}
+
+.social-icons a {
+	text-decoration: none;
+	font-size: 30px;
+	margin-right: 15px;
+	color: #1F1F1F;
+	display: inline-block;
+	transition: transform 0.5s;
+}
+
+.social-icons a:hover {
+	color: #637EB6;
+	transform: translateY(-5px);
+}
+
+.btn.btn2 {
+	display: inline-block;
+	background: #637EB6;
+	color: #FFFFFF;
+	width: 200px;
+	height: 50px;
+	font-size: 18px;
+}
+
+.contact-right form {
+	width: 100%;
+}
+form input, form textarea {
+	width: 100%;
+	border: 0;
+	outline: none;
+	background: #E3E3E0;
+	padding: 15px;
+	margin: 15px 0;
+	color: #1F1F1F;
+	font-size: 18px;
+	border-radius: 6px;
+}
